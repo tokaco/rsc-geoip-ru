@@ -1,4 +1,4 @@
-# Auto-generated 2026-12-01T18:18:54Z from ipverse/country-ip-blocks
+# Auto-generated 2026-12-02T23:33:44Z from ipverse/country-ip-blocks
 /ip firewall address-list remove [find list=geoip-ru comment=geoip-ru-auto]
 /ip firewall address-list
 add list=geoip-ru address=2.56.24.0/22 comment=geoip-ru-auto
@@ -3759,7 +3759,7 @@ add list=geoip-ru address=93.120.128.0/17 comment=geoip-ru-auto
 add list=geoip-ru address=93.123.128.0/17 comment=geoip-ru-auto
 add list=geoip-ru address=93.124.0.0/17 comment=geoip-ru-auto
 add list=geoip-ru address=93.153.128.0/17 comment=geoip-ru-auto
-add list=geoip-ru address=93.157.8.0/22 comment=geoip-ru-auto
+add list=geoip-ru address=93.157.8.0/21 comment=geoip-ru-auto
 add list=geoip-ru address=93.157.16.0/21 comment=geoip-ru-auto
 add list=geoip-ru address=93.157.40.0/21 comment=geoip-ru-auto
 add list=geoip-ru address=93.157.56.0/23 comment=geoip-ru-auto
@@ -5100,6 +5100,7 @@ add list=geoip-ru address=185.0.12.0/22 comment=geoip-ru-auto
 add list=geoip-ru address=185.0.44.0/22 comment=geoip-ru-auto
 add list=geoip-ru address=185.1.0.0/24 comment=geoip-ru-auto
 add list=geoip-ru address=185.1.13.0/24 comment=geoip-ru-auto
+add list=geoip-ru address=185.1.16.0/24 comment=geoip-ru-auto
 add list=geoip-ru address=185.1.19.0/24 comment=geoip-ru-auto
 add list=geoip-ru address=185.1.23.0/24 comment=geoip-ru-auto
 add list=geoip-ru address=185.1.41.0/24 comment=geoip-ru-auto
@@ -7278,6 +7279,7 @@ add list=geoip-ru address=193.254.3.0/24 comment=geoip-ru-auto
 add list=geoip-ru address=193.254.16.0/23 comment=geoip-ru-auto
 add list=geoip-ru address=193.254.208.0/23 comment=geoip-ru-auto
 add list=geoip-ru address=193.254.224.0/22 comment=geoip-ru-auto
+add list=geoip-ru address=193.254.232.0/23 comment=geoip-ru-auto
 add list=geoip-ru address=193.254.248.0/23 comment=geoip-ru-auto
 add list=geoip-ru address=194.0.68.0/22 comment=geoip-ru-auto
 add list=geoip-ru address=194.0.112.0/22 comment=geoip-ru-auto
