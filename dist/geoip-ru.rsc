@@ -1,4 +1,4 @@
-# Auto-generated 2026-12-09T13:55:53Z from ipverse/country-ip-blocks
+# Auto-generated 2026-12-10T16:08:22Z from ipverse/country-ip-blocks
 /ip firewall address-list remove [find list=geoip-ru comment=geoip-ru-auto]
 /ip firewall address-list
 add list=geoip-ru address=2.56.24.0/22 comment=geoip-ru-auto
