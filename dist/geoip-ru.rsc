@@ -1,4 +1,4 @@
-# Auto-generated 2026-12-23T08:01:17Z from ipverse/country-ip-blocks
+# Auto-generated 2026-12-24T08:01:17Z from ipverse/country-ip-blocks
 /ip firewall address-list remove [find list=geoip-ru comment=geoip-ru-auto]
 /ip firewall address-list
 add list=geoip-ru address=2.56.24.0/22 comment=geoip-ru-auto
@@ -3952,7 +3952,7 @@ add list=geoip-ru address=94.158.220.0/23 comment=geoip-ru-auto
 add list=geoip-ru address=94.158.222.0/24 comment=geoip-ru-auto
 add list=geoip-ru address=94.159.0.0/17 comment=geoip-ru-auto
 add list=geoip-ru address=94.180.0.0/15 comment=geoip-ru-auto
-add list=geoip-ru address=94.187.192.0/20 comment=geoip-ru-auto
+add list=geoip-ru address=94.187.192.0/19 comment=geoip-ru-auto
 add list=geoip-ru address=94.188.0.0/17 comment=geoip-ru-auto
 add list=geoip-ru address=94.190.0.0/17 comment=geoip-ru-auto
 add list=geoip-ru address=94.198.0.0/21 comment=geoip-ru-auto
@@ -4368,6 +4368,7 @@ add list=geoip-ru address=109.238.240.0/20 comment=geoip-ru-auto
 add list=geoip-ru address=109.239.208.0/20 comment=geoip-ru-auto
 add list=geoip-ru address=109.252.0.0/16 comment=geoip-ru-auto
 add list=geoip-ru address=109.254.0.0/16 comment=geoip-ru-auto
+add list=geoip-ru address=111.88.72.0/23 comment=geoip-ru-auto
 add list=geoip-ru address=111.88.78.0/24 comment=geoip-ru-auto
 add list=geoip-ru address=111.88.80.0/21 comment=geoip-ru-auto
 add list=geoip-ru address=111.88.96.0/19 comment=geoip-ru-auto
@@ -4448,8 +4449,7 @@ add list=geoip-ru address=137.22.144.0/21 comment=geoip-ru-auto
 add list=geoip-ru address=137.22.153.0/24 comment=geoip-ru-auto
 add list=geoip-ru address=137.22.154.0/23 comment=geoip-ru-auto
 add list=geoip-ru address=137.22.156.0/22 comment=geoip-ru-auto
-add list=geoip-ru address=137.44.128.0/19 comment=geoip-ru-auto
-add list=geoip-ru address=137.44.160.0/21 comment=geoip-ru-auto
+add list=geoip-ru address=137.44.128.0/18 comment=geoip-ru-auto
 add list=geoip-ru address=137.44.192.0/20 comment=geoip-ru-auto
 add list=geoip-ru address=137.44.208.0/21 comment=geoip-ru-auto
 add list=geoip-ru address=137.44.228.0/22 comment=geoip-ru-auto
@@ -4566,6 +4566,7 @@ add list=geoip-ru address=152.89.108.0/22 comment=geoip-ru-auto
 add list=geoip-ru address=152.89.132.0/22 comment=geoip-ru-auto
 add list=geoip-ru address=152.89.196.0/24 comment=geoip-ru-auto
 add list=geoip-ru address=152.89.216.0/22 comment=geoip-ru-auto
+add list=geoip-ru address=152.228.110.0/23 comment=geoip-ru-auto
 add list=geoip-ru address=152.228.112.0/20 comment=geoip-ru-auto
 add list=geoip-ru address=153.51.32.0/19 comment=geoip-ru-auto
 add list=geoip-ru address=153.51.64.0/18 comment=geoip-ru-auto
